@@ -1,0 +1,44 @@
+# --- DJANGO (Backend) ---
+# Compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos Virtuales (Nombres comunes)
+env/
+venv/
+.env_win/
+.venv/
+
+# Base de datos (Si usas SQLite local, no se suele subir)
+db.sqlite3
+db.sqlite3-journal
+
+# Variables de entorno y secretos (¡MUY IMPORTANTE!)
+.env
+.env.local
+
+# Archivos estáticos recolectados
+static_root/
+media_root/
+
+# --- ANGULAR (Frontend) ---
+# Dependencias de Node (Pesadas e innecesarias en el repo)
+node_modules/
+
+# Build de producción
+/dist
+/tmp
+/out-tsc
+
+# Archivos de configuración locales o logs
+.angular/
+npm-debug.log
+yarn-error.log
+package-lock.json # Opcional: Generalmente SÍ se sube, pero si usas yarn puedes ignorarlo. Recomendado subirlo.
+
+# --- IDEs y Sistema Operativo ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
